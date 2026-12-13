@@ -34,23 +34,23 @@ Nếu học nghiêm túc (10-15h/tuần): ~3 tháng. Mỗi module 90-120 phút.
 |:---:|---|---|
 | 00 | [Setup cluster](00-setup.vi.md) | Bật K8s trong OrbStack, `kubectl` đầu tiên |
 | 01 | [K8s là gì](01-k8s-la-gi.vi.md) | Vì sao Compose không đủ, K8s giải quyết gì |
-| 02 | Pod đầu tiên | Pod = container + metadata, lifecycle, logs, exec |
-| 03 | Deployment | Scale, rolling update, rollback |
-| 04 | Service & DNS | ClusterIP, NodePort, LoadBalancer — service discovery |
-| 05 | ConfigMap & Secret | Env config tách khỏi code, secret không commit |
-| 06 | Volume & PersistentVolume | PVC, StorageClass, StatefulSet teaser |
-| 07 | Ingress | HTTP route, TLS, Ingress controller |
-| 08 | Probe (liveness/readiness/startup) | Phân biệt alive/ready; rolling update graceful |
-| 09 | Debug Pod | Describe, logs, events, exec, `kubectl debug`, common failures |
+| 02 | [Pod đầu tiên](02-pod-dau-tien.vi.md) | Pod = container + metadata, lifecycle, logs, exec, init container |
+| 03 | [Deployment](03-deployment.vi.md) | Self-heal, scale, rolling update, rollback, ReplicaSet hierarchy |
+| 04 | [Service & DNS](04-service-va-dns.vi.md) | ClusterIP, NodePort, LoadBalancer, Headless, DNS CoreDNS |
+| 05 | [ConfigMap & Secret](05-configmap-va-secret.vi.md) | Config tách code, 3 cách consume, Sealed Secrets, pitfall rollout |
+| 06 | [Volume & PVC](06-volume-va-pvc.vi.md) | PV, PVC, StorageClass, access mode, reclaim policy, StatefulSet |
+| 07 | [Ingress](07-ingress.vi.md) | HTTP route, host/path, TLS, cert-manager, nginx-ingress install |
+| 08 | [Probe](08-probe.vi.md) | Liveness vs Readiness vs Startup, graceful shutdown, preStop |
+| 09 | [Debug Pod](09-debug-pod.vi.md) | 5 Pod state + debug framework, `kubectl debug` ephemeral container |
 
 ### Phase 2 — Ecosystem (module 10-12)
 
 | # | Module | Nội dung |
 |:---:|---|---|
-| 10 | Helm | Chart, release, values, templating |
-| 11 | RBAC & ServiceAccount | Phân quyền, impersonation, audit |
-| 12 | HPA & Job/CronJob | Auto-scale, batch workload |
-| – | [Cheat sheet](cheat-sheet.vi.md) | `kubectl` reference nhanh |
+| 10 | [Helm](10-helm.vi.md) | Chart, Release, Repository, template, rollback, atomic install |
+| 11 | [RBAC & ServiceAccount](11-rbac-va-serviceaccount.vi.md) | Role/ClusterRole/Binding, can-i, in-cluster API, external OIDC |
+| 12 | [HPA & Job/CronJob](12-hpa-va-job.vi.md) | Auto-scale (metrics-server), batch Job, CronJob + TZ gotcha |
+| – | [Cheat sheet](cheat-sheet.vi.md) | `kubectl` reference nhanh, decision tree debug, safety table |
 
 Sau course này: nếu muốn tiếp, chuyển sang [platform-lab](https://github.com/nguyentrongoanh/platform-lab) (chưa viết) — GitOps, service mesh, observability.
 
